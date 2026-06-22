@@ -15,9 +15,9 @@ public class Main {
         System.out.println("\n------------------");
 
         // 2 Cuenta y CuentaCorriente
-        CuentaCorriente cc = new CuentaCorriente(500, 200);
+        CuentaCorriente c = new CuentaCorriente(500, 200);
 
-        cc.retirar(600);
+        c.retirar(600);
         System.out.println("Saldo actual: " + cc.saldo);
 
         System.out.println("\n------------------");
